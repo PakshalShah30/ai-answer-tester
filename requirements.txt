@@ -1,0 +1,4 @@
+pyyaml>=6.0
+pytest>=8.0
+# Only needed for the live Claude bot (--bot claude):
+anthropic>=2.0
